@@ -1,0 +1,3 @@
+Group,Cached (median),Uncached (median)
+All sites,62 ms,680 ms
+WooCommerce stores,59 ms,"1,150 ms"
